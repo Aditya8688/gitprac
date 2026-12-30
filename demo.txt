@@ -10,6 +10,3 @@ this is the fifth line in main. c5
 this is fifth line in deploy, D1
 this is sixth line in deploy, D2
 this is fifth line main.
-some some
-c9 some some 
-this is seventh line in main. c7
